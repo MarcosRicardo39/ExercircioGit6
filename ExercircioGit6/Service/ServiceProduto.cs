@@ -12,8 +12,15 @@ namespace ExercircioGit6.Service
         {
             produto.Preco = produto.Preco * 2;
 
+
+           
         }
 
+        public void MostrarPrecoProduto(Produto produto)
+        {
 
+            Console.WriteLine($"O preço em dobro do produto é {produto.Preco}");
+
+        }
     }
 }

@@ -5,6 +5,7 @@ global using System.Linq;
 global using System.Net.Http;
 global using System.Threading;
 global using System.Threading.Tasks;
+using ExercircioGit6.Model;
 
 namespace ExercircioGit;
 
@@ -13,10 +14,9 @@ public class Program
 
     public static void Main()
     {
+        Produto produto = new Produto(1,"Violão",50.00m);
 
-
-
-
+       
 
     }
 
